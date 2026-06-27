@@ -1,0 +1,18 @@
+{
+  "name": "poolmetrics-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "backend:install": "cd backend && npm install",
+    "backend:start": "cd backend && npm run dev",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:start": "cd frontend && npm run start",
+    "install:all": "npm run backend:install && npm run frontend:install",
+    "dev": "npm run frontend:start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
